@@ -68,7 +68,7 @@ The `<rule_type>` represents `column_based_rule` or `row_based_rule` rule type. 
 
 The difference between these types is how the data is retrieved from the SSD files and creates the LOD triples. A column-based rule creates a set of LOD triples by associating a single data item (the first data item of a source column) to a set of data items provided by a target column, whereas a row-based rule creates a set of LOD triples by associating data items provided by a source column to corresponding data items provided by a target column (one association for each existing row of the source column). The figure below illustrate the difference between the rules types where `(a)` refers to `column_based_rule` and `(b)` refers to `row_based_rule`.
 
-![](rule-flow-demonstration-alternative.jpg "(a) represents column_based_rule. (b) represents row_based_rule")
+![](https://github.com/gcsgpp/SSD2LOD/blob/master/rule-flow-demonstration-alternative.jpg "(a) represents column_based_rule. (b) represents row_based_rule")
 
 The blue rectangle presented in the image above represents the RDF triple subject, the arrow represents the RDF triple predicate and the red rectangle represents the RDF triple object.
 
