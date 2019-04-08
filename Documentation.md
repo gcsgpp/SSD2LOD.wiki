@@ -118,7 +118,7 @@ Flags are special operations that are executed over the extracted data from a `<
    * `/DT` specifies which XML Schema Definition datatype the triple object should be defined in the exported tripleset. Any [primitive XSD datatype](https://www.w3.org/TR/xmlschema11-2/#built-in-primitive-datatypes) available can be used in the `<datatype>`
  * `/ID("<value>")`
    * `/ID` specify a custom value to be appended in the base IRI to create a unique IRI. The default behaviour is to use the data item extracted from the SSD file to append in the base IRI.
- * `/COL("<filename>", "<column_number>")`
+ * `/COL("<column_number>", "<filename>")`
    * `/COL` specify the column position in the SSD file to be extracted. This flag is useful when the SSD file contain multiples columns with same header name what will make a unexpected behaviour since the header name must be unique.
  * `/CE("<condition_element_identifier>")`
    * `/CE` specify the Condition Element to be executed during the transformation process. Condition Element is a element to assert that the data item is valid according to few conditions defined. This element will be further explained later. The `<condition_element_identifier>` is the unique identifier of one of the Condition Element specified in the transformation specification rule document.
