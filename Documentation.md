@@ -97,7 +97,7 @@ row_based_rule organismTransformation [ "List of Organisms" is_equivalent_to "or
 
 The example above presents a `column_based_rule` identified as *investigation*. The triple subject of this rule is the content extracted from the SSD Column *Experiment Identifier* and the RDF node is of type *investigation* (ontology class). This rule contains two rule statements. The first statement links the triple subject to each data item found in the SSD Column *Researcher Names* using the predicate *Contributor*. The second statement links the triple subject to each subject created in the *organismTransformation* rule using the *has participant* predicate.
 
-The `row_based_rule` is identified as *organismTransformation*. This rule transform each data item found in the SSD Column *List of Organisms* into RDF node and use them as triple subject (of type *organism*). Each triple subject created will link to the data item found in the SSD Column *List of Organisms* of its respective SSD line using the predicate *has participant*. 
+The `row_based_rule` is identified as *organismTransformation*. This rule transform each data item found in the SSD Column *List of Organisms* into RDF node and use them as triple subject (of type *organism*). Each triple subject created will link to the data item found in the SSD Column *List of Organisms* of its respective SSD line using the predicate *label*. 
 
 Additionally, the extracted data item can be modified/manipulated by defining flags.
 
